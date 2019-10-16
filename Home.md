@@ -1,4 +1,4 @@
-I have used three different design on my personal website.
+I have used three different designs on my personal website.
 
 1. Simply HTML and CSS
 
