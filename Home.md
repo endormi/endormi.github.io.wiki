@@ -1,1 +1,7 @@
-Welcome to my [github pages](https://endormi.io) website. Check the [New Features](https://github.com/endormi/endormi.github.io/wiki/New-Features) if you wish to contribute to my page.
+I have used three different design on my personal website.
+
+1. Simply HTML and CSS
+
+2. Gatsby.js with ContentfulCMS
+
+3. (Current) Hugo-coder static site generator
